@@ -17,7 +17,7 @@ class Logger {
     if (level >= this.level) {
       const timestamp = new Date().toISOString();
       const levelName = LogLevel[level];
-      console.log(`[${timestamp}] [${levelName}] ${message}`, ...args);
+      console.error(`[${timestamp}] [${levelName}] ${message}`, ...args);
     }
   }
 

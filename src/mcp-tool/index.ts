@@ -139,7 +139,7 @@ export class WechatMcpTool {
     }
 
     this.enabledTools = tools.map(tool => tool.name);
-    console.log(`[WechatMcpTool] Registered ${tools.length} tools to MCP server`);
+    console.error(`[WechatMcpTool] Registered ${tools.length} tools to MCP server`);
   }
 
   /**

@@ -11,7 +11,7 @@ export interface Logger {
 
 class ConsoleLogger implements Logger {
   info(message: string, ...args: unknown[]): void {
-    console.log(`[INFO] ${message}`, ...args);
+    console.error(`[INFO] ${message}`, ...args);
   }
 
   error(message: string, ...args: unknown[]): void {
@@ -19,11 +19,11 @@ class ConsoleLogger implements Logger {
   }
 
   warn(message: string, ...args: unknown[]): void {
-    console.warn(`[WARN] ${message}`, ...args);
+    console.error(`[WARN] ${message}`, ...args);
   }
 
   debug(message: string, ...args: unknown[]): void {
-    console.debug(`[DEBUG] ${message}`, ...args);
+    console.error(`[DEBUG] ${message}`, ...args);
   }
 }
 
